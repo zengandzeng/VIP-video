@@ -1,17 +1,50 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-  <head>
+@@ -4,53 +4,23 @@
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#4f46e5" />
-    <meta name="description" content="全网VIP视频免费解析 - 高清、流畅、无广告" />
-    <title>UniParse - 全网VIP视频解析</title>
+    <meta name="description" content="全网VIP视频在线解析 - 高清、流畅、无广告" />
+    <title>LookMe - 全网VIP视频解析</title>
+    <!-- 使用 Tailwind CDN 快速样式支持 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        width: 100%;
+      }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      }
+      /* 修复 React root 容器高度和宽度 */
+      #root {
+        min-height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* 确保子元素在交叉轴上居中 */
+      }
+      /* 隐藏滚动条但保留功能 */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <meta name="description" content="全网VIP视在线解析 - 高清、流畅、无广告" />
+    <title>LookMe-全网VIP视频解析</title>
   <script type="importmap">
 {
   "imports": {
-    "react": "https://aistudiocdn.com/react@^19.2.1",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
-    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6"
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
     "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
     "vite": "https://aistudiocdn.com/vite@^7.2.6",
     "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1"
@@ -19,8 +52,11 @@
 }
 </script>
 </head>
+  <body class="bg-gray-50 text-slate-800 antialiased">
   <body>
     <div id="root"></div>
+    <!-- 指向 src 目录下的入口文件，使用 ./ 相对路径以避免构建解析错误 -->
     <script type="module" src="./src/index.tsx"></script>
+    <script type="module" src="/src/index.tsx"></script>
   </body>
 </html>
