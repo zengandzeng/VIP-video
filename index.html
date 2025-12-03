@@ -1,18 +1,26 @@
-<change>
-<file>index.html</file>
-<description>Remove CDN script and fix root container styles for better layout control</description>
-<content><![CDATA[<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="theme-color" content="#4f46e5" />
-<meta name="description" content="全网VIP视频免费解析 - 高清、流畅、无广告" />
-<title>LookMe-全网VIP视频解析</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="description" content="全网VIP视频免费解析 - 高清、流畅、无广告" />
+    <title>UniParse - 全网VIP视频解析</title>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1"
+  }
+}
+</script>
 </head>
-<body>
-<div id="root"></div>
-<script type="module" src="/src/index.tsx"></script>
-</body>
-</html>]]></content>
-</change>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/index.tsx"></script>
+  </body>
+</html>
