@@ -31,7 +31,7 @@ const Player: React.FC<PlayerProps> = ({ playUrl, isParsing }) => {
              <div className="w-0 h-0 border-t-[15px] border-t-transparent border-l-[25px] border-l-slate-600 border-b-[15px] border-b-transparent ml-2"></div>
            </div>
            <p className="text-lg font-medium">输入视频地址开始播放</p>
-           <p className="text-sm text-slate-600 mt-2">支持优酷、爱奇艺、腾讯、B站等</p>
+           <p className="text-sm text-slate-600 mt-2">支持腾讯、优酷、爱奇艺、B站等</p>
         </div>
       )}
 

@@ -163,7 +163,7 @@ const AdminDashboard: React.FC<AdminDashboardProps> = ({ users, onUpdateUser, on
               <div className="space-y-4">
                  <div>
                    <label className="block text-sm font-medium text-slate-700 mb-2">网站公告</label>
-                   <textarea className="w-full p-3 rounded-lg border border-gray-200 h-24" defaultValue="欢迎使用UniParse VIP解析服务，请勿用于非法用途。" />
+                   <textarea className="w-full p-3 rounded-lg border border-gray-200 h-24" defaultValue="欢迎使用LookMe VIP解析服务，仅供学习和研究，请勿用于非法用途。" />
                  </div>
                  <div className="flex items-center justify-between py-3 border-t border-gray-100">
                     <span className="text-sm font-medium text-slate-700">开启新用户注册</span>
